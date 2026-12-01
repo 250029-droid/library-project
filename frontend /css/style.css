@@ -1,0 +1,216 @@
+/* [1-A'ZO - FRONTEND]: Umumiy reset va asosiy shrift sozlamalari */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #1e293b;
+}
+
+/* [1-A'ZO - FRONTEND]: Navigatsiya paneli stillari */
+.navbar {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.btn-nav {
+    background-color: #2563eb;
+    padding: 7px 14px;
+    border-radius: 5px;
+    color: #ffffff !important;
+}
+
+/* [1-A'ZO - FRONTEND]: Qidiruv banneri stillari */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    text-align: center;
+    padding: 44px 20px;
+}
+
+.hero h1 {
+    margin-bottom: 8px;
+}
+
+.search-box {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 380px;
+    padding: 11px 14px;
+    border: none;
+    border-radius: 6px;
+}
+
+.search-box button {
+    padding: 11px 20px;
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* [1-A'ZO - FRONTEND]: Konteyner va kitob kartochkalari gridi */
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 20px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.toolbar select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.book-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book-category {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #2563eb;
+    text-transform: uppercase;
+}
+
+.book-card h3 {
+    margin: 8px 0 6px;
+}
+
+.book-author {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+}
+
+.status-ok {
+    color: #059669;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.status-busy {
+    color: #dc2626;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+.btn:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* [1-A'ZO - FRONTEND]: Forma kartochkasi va xabarlar stillari */
+.card-box {
+    background-color: #ffffff;
+    max-width: 460px;
+    margin: 20px auto;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card-box h2 {
+    margin-bottom: 16px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.status-msg {
+    margin-top: 12px;
+    font-weight: 600;
+}
