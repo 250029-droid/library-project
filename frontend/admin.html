@@ -1,4 +1,4 @@
-<!-- [1-A'ZO - FRONTEND]: Yangi kitob qo'shish va boshqarish sahifasi -->
+<!-- [1-A'ZO - FRONTEND]: Kutubxonachi / Admin panel sahifasi -->
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -11,42 +11,47 @@
 <body>
     <!-- [1-A'ZO - FRONTEND]: Yuqori navigatsiya menyusi -->
     <header class="navbar">
-        <div class="logo">📚 UniLibrary Admin</div>
+        <div class="logo">📚 UniLibrary</div>
         <nav class="nav-links">
             <a href="index.html">Kitoblar</a>
             <a href="admin.html" class="active">Admin</a>
-            <a href="login.html" class="btn-nav">Kirish</a>
+            <a href="login.html" class="btn-nav" id="navUser">Kirish</a>
         </nav>
     </header>
 
-    <!-- [1-A'ZO - FRONTEND]: Yangi kitob qo'shish formasi -->
+    <!-- [1-A'ZO - FRONTEND]: Yangi kitob qo'shish va boshqaruv qismi -->
     <main class="container">
         <div class="card-box">
             <h2>Yangi kitob qo‘shish</h2>
             <form id="addBookForm">
                 <div class="form-group">
-                    <label for="title">Kitob nomi</label>
-                    <input type="text" id="title" required placeholder="Kitob nomi">
+                    <label for="bookTitle">Kitob nomi</label>
+                    <input type="text" id="bookTitle" required placeholder="Masalan: C++ Dasturlash Asoslari">
                 </div>
                 <div class="form-group">
-                    <label for="author">Muallif</label>
-                    <input type="text" id="author" required placeholder="Muallif ismi">
+                    <label for="bookAuthor">Muallif</label>
+                    <input type="text" id="bookAuthor" required placeholder="Muallif ismi">
                 </div>
                 <div class="form-group">
-                    <label for="category">Kategoriya</label>
-                    <select id="category">
+                    <label for="bookCategory">Kategoriya</label>
+                    <select id="bookCategory">
                         <option value="Dasturlash">Dasturlash</option>
                         <option value="Matematika">Matematika</option>
                         <option value="Badiiy">Badiiy adabiyot</option>
                     </select>
                 </div>
-                <button type="submit" class="btn btn-primary">Saqlash</button>
+                <button type="submit" class="btn btn-primary">Kitobni saqlash</button>
                 <p id="adminStatus" class="status-msg"></p>
             </form>
         </div>
+
+        <section class="admin-list-section">
+            <h3>Kitoblar nazorati</h3>
+            <div id="adminBooksList" class="admin-list"></div>
+        </section>
     </main>
 
-    <!-- [1-A'ZO - FRONTEND]: Forma yuborish mantiqi (js/app.js ichida) -->
+    <!-- [1-A'ZO - FRONTEND]: Admin boshqaruv mantiqi -->
     <script src="js/app.js"></script>
 </body>
 </html>

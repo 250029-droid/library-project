@@ -1,33 +1,36 @@
-<!-- [1-A'ZO - FRONTEND]: Foydalanuvchi / kutubxonachi kirish sahifasi -->
+<!-- [1-A'ZO - FRONTEND]: Talaba va admin kirish (Login) sahifasi -->
 <!DOCTYPE html>
 <html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kirish — UniLibrary</title>
+    <!-- [1-A'ZO - FRONTEND]: Umumiy dizayn faylini ulash -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <!-- [1-A'ZO - FRONTEND]: Yuqori navigatsiya menyusi -->
     <header class="navbar">
         <div class="logo">📚 UniLibrary</div>
         <nav class="nav-links">
             <a href="index.html">Kitoblar</a>
             <a href="admin.html">Admin</a>
-            <a href="login.html" class="active">Kirish</a>
+            <a href="login.html" class="btn-nav active">Kirish</a>
         </nav>
     </header>
 
+    <!-- [1-A'ZO - FRONTEND]: Tizimga kirish formasi -->
     <main class="container">
         <div class="card-box">
             <h2>Tizimga kirish</h2>
             <form id="loginForm">
                 <div class="form-group">
-                    <label for="username">Foydalanuvchi nomi</label>
-                    <input type="text" id="username" required placeholder="Masalan: user2026">
+                    <label for="username">Login yoki Talaba ID</label>
+                    <input type="text" id="username" required placeholder="Masalan: 250029">
                 </div>
                 <div class="form-group">
                     <label for="password">Parol</label>
-                    <input type="password" id="password" required placeholder="Parolni kiriting">
+                    <input type="password" id="password" required placeholder="Parolingizni kiriting">
                 </div>
                 <button type="submit" class="btn btn-primary">Kirish</button>
                 <p id="loginStatus" class="status-msg"></p>
@@ -35,6 +38,7 @@
         </div>
     </main>
 
+    <!-- [1-A'ZO - FRONTEND]: Login tekshiruvi mantiqi -->
     <script src="js/app.js"></script>
 </body>
 </html>
