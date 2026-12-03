@@ -1,0 +1,292 @@
+/* [1-A'ZO - FRONTEND]: Asosiy o'zgaruvchilar va sahifa uslubi */
+:root {
+    --primary: #1e3a8a;
+    --primary-hover: #172554;
+    --accent: #2563eb;
+    --bg: #f4f6f9;
+    --card-bg: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --success: #15803d;
+    --danger: #b91c1c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* [1-A'ZO - FRONTEND]: Navigatsiya paneli */
+.navbar {
+    background-color: var(--primary);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.nav-links a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.btn-nav {
+    background-color: var(--accent);
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    text-decoration: none !important;
+}
+
+/* [1-A'ZO - FRONTEND]: Hero va qidiruv qismi */
+.hero {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1.5rem;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    opacity: 0.92;
+    margin-bottom: 1.5rem;
+}
+
+.search-box {
+    max-width: 540px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.search-box button {
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* [1-A'ZO - FRONTEND]: Konteyner va kitoblar katakchasi */
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.toolbar select {
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    font-size: 0.95rem;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.book-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.book-badge {
+    display: inline-block;
+    font-size: 0.78rem;
+    background-color: #eff6ff;
+    color: var(--accent);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.book-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.book-author {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.status-available {
+    color: var(--success);
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+
+.status-borrowed {
+    color: var(--danger);
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+
+/* [1-A'ZO - FRONTEND]: Formalar va tugmalar */
+.card-box {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card-box h2 {
+    margin-bottom: 1.25rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.btn {
+    padding: 0.65rem 1.1rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-reserve {
+    background-color: var(--accent);
+    color: #fff;
+    width: 100%;
+}
+
+.btn-reserve:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.btn-delete {
+    background-color: var(--danger);
+    color: #fff;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.85rem;
+}
+
+.status-msg {
+    margin-top: 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* [1-A'ZO - FRONTEND]: Admin ro'yxati */
+.admin-list-section {
+    max-width: 760px;
+    margin: 2rem auto 0;
+}
+
+.admin-list-section h3 {
+    margin-bottom: 1rem;
+}
+
+.admin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.admin-item {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
